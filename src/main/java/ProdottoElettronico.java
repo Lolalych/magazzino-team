@@ -14,4 +14,8 @@ public class ProdottoElettronico extends Prodotto {
     public String descrivi() {
         return "[Elettronico] " + super.descrivi() + " | Garanzia: " + mesiGaranzia + " mesi";
     }
+
+    public double calcolaPrezzoScontato() {
+        return getPrezzo() * 0.90;
+    }
 }

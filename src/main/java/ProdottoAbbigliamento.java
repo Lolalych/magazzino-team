@@ -1,6 +1,6 @@
-public class ProdottoAbigliamento extends Prodotto {
+public class ProdottoAbbigliamento extends Prodotto {
     private String taglia;
-    public ProdottoAbigliamento(String nome, double prezzo, int quantita, String misura){
+    public ProdottoAbbigliamento(String nome, double prezzo, int quantita, String misura){
         super (nome, prezzo, quantita);
         this.taglia = taglia;
     }
